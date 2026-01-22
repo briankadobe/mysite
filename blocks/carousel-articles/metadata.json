@@ -1,0 +1,40 @@
+{
+  "variantName": "carousel-articles",
+  "baseBlock": "carousel",
+  "version": "1.0.0",
+  "created": "2026-01-22T09:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.lg.com/fr/lg-experience",
+    "originPage": "LG Experience hub page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "article-carousel",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + category tag + title link",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "article hub pages",
+      "blog landing pages",
+      "content discovery pages",
+      "featured articles carousel"
+    ],
+    "notSuitableFor": [
+      "product pages",
+      "hero banners with CTAs",
+      "image-only galleries"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/fr/lg-experience"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-22T09:35:00.000Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "variantName": "cards-articles",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-01-22T09:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.lg.com/fr/lg-experience",
+    "originPage": "LG Experience hub page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "comfortable",
+    "purpose": "article-teasers",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + category + title + description + link",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "article listing pages",
+      "blog archive pages",
+      "content hub pages",
+      "news sections"
+    ],
+    "notSuitableFor": [
+      "product catalog pages",
+      "feature highlight sections",
+      "team member listings"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/fr/lg-experience"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-22T09:35:00.000Z"
+  }
+}
