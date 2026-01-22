@@ -1,0 +1,40 @@
+{
+  "variantName": "tabs-products",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-01-22T09:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.lg.com/fr/lg-experience",
+    "originPage": "LG Experience hub page",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "comfortable",
+    "purpose": "product-categories",
+    "imagePattern": "icon"
+  },
+  "contentPattern": {
+    "structure": "tab label + icon grid with links",
+    "buttonCount": 0,
+    "imageCount": "multiple icons per tab"
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product category navigation",
+      "category landing pages",
+      "navigation hub sections",
+      "product family showcases"
+    ],
+    "notSuitableFor": [
+      "FAQ sections",
+      "content-heavy tabbed sections",
+      "technical specification tabs"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/fr/lg-experience"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-22T09:35:00.000Z"
+  }
+}
